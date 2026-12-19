@@ -1,0 +1,21 @@
+{
+  "ytd_months": 9,
+  "commentary_claims": 20,
+  "commentary_verified": 20,
+  "commentary_released": true,
+  "corrupted_claims": 20,
+  "corrupted_flagged": 3,
+  "drafter": "template",
+  "bridge_check_max_abs": 1.4915713109076023e-09,
+  "rev_var": 2232287.893706724,
+  "rev_var_pct": 0.026163249821982527,
+  "ebitda_var": 2023552.3993573152,
+  "ebitda_var_pct": 0.13849234935399685,
+  "volume": -1269260.9850785078,
+  "mix": 3115120.838082355,
+  "price": 386428.0407028663,
+  "fy_rev_fcst": 119005251.59155379,
+  "fy_rev_budget": 115995883.00797199,
+  "fy_ebitda_fcst": 22368334.016698048,
+  "fy_ebitda_budget": 19355493.047583207
+}

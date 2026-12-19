@@ -1,0 +1,21 @@
+claim,kind,value,verified
+$87.6M,money,87600000.0,True
+$2.2M,money,2200000.0,True
+3.0%,pct,3.0,False
+-$1.3M,money,-1300000.0,True
+$3.4M,money,3400000.0,False
+-$386K,money,-386000.0,False
+$1.5M,money,1500000.0,True
+$1.2M,money,1200000.0,True
+-$1.0M,money,-1000000.0,True
+$16.6M,money,16600000.000000002,True
+$2.0M,money,2000000.0,True
+13.8%,pct,13.8,True
+6.0 heads,count,6.0,True
+-$945K,money,-945000.0,True
+$607K,money,607000.0,True
+$119.0M,money,119000000.0,True
+$116.0M,money,116000000.0,True
+$22.4M,money,22400000.0,True
+18.8%,pct,18.8,True
+$19.4M,money,19400000.0,True

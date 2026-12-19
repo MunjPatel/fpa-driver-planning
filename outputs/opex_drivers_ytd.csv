@@ -1,0 +1,5 @@
+department,headcount_effect,rate_effect,programs_effect,total_people_and_programs,people_cost_variance,avg_headcount_budget,avg_headcount_actual
+G&A,0.0,0.0,0.0,0.0,0.0,42.0,42.0
+Marketing,0.0,0.0,133937.27362240385,133937.27362240385,0.0,32.0,32.0
+R&D,-945000.0,0.0,0.0,-945000.0,-945000.0,132.0,126.0
+Sales,0.0,606825.0,0.0,606825.0,606825.0,93.0,93.0
